@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>湘南平 観光ガイド｜高麗山公園（平塚・大磯）</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <meta name="description" content="湘南平（高麗山公園）の見どころ、アクセス、営業時間・モデルコースを1ページで。夕景・夜景の名所、ハイキング、バス・車での行き方も。" />
+</head>
+<body class="bg-neutral-50 text-neutral-900">
+  <!-- Hero -->
+  <header class="relative overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-b from-amber-200/40 to-transparent pointer-events-none"></div>
+    <div class="mx-auto max-w-6xl px-6 py-16 sm:py-20">
+      <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight">湘南平 観光ガイド</h1>
+      <p class="mt-3 sm:mt-4 text-lg sm:text-xl text-neutral-700">高麗山公園（平塚市・大磯町）／相模湾と富士を望む“夕景・夜景”の名所</p>
+      <div class="mt-6 flex flex-wrap gap-3">
+        <span class="inline-flex items-center rounded-full bg-amber-100 px-3 py-1 text-sm">#夜景100選</span>
+        <span class="inline-flex items-center rounded-full bg-blue-100 px-3 py-1 text-sm">#ハイキング初級</span>
+        <span class="inline-flex items-center rounded-full bg-green-100 px-3 py-1 text-sm">#家族連れOK</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-6xl px-6 pb-24">
+    <!-- Highlights -->
+    <section class="mt-10 grid gap-6 sm:grid-cols-3">
+      <div class="rounded-2xl bg-white shadow p-6">
+        <h2 class="text-xl font-bold">見どころ</h2>
+        <ul class="mt-3 list-disc list-inside space-y-2 text-sm leading-6">
+          <li>展望台から <strong>相模湾・三浦半島・房総半島・富士山</strong> を一望（冬は特にクリア）</li>
+          <li>レストハウスのテラス＆展望デッキで夕日と夜景を満喫</li>
+          <li>春は桜、通年で絶景の<strong>デート＆家族</strong>スポット</li>
+        </ul>
+      </div>
+      <div class="rounded-2xl bg-white shadow p-6">
+        <h2 class="text-xl font-bold">施設・営業時間（要確認）</h2>
+        <ul class="mt-3 list-disc list-inside space-y-2 text-sm leading-6">
+          <li>公園エリア：通年開放</li>
+          <li>管理事務所：9:30〜21:30</li>
+          <li>レストハウス：9:30〜21:30</li>
+          <li>レストラン：11:00〜17:00（LO 16:30）※水曜＆第3火曜 休</li>
+          <li>売店：10:00〜17:00 ※水曜 休</li>
+          <li>駐車場：あり（混雑時は満車注意）</li>
+        </ul>
+        <p class="mt-2 text-xs text-neutral-500">※季節や運営により変更の可能性。出発前に公式・現地掲示をご確認ください。</p>
+      </div>
+      <div class="rounded-2xl bg-white shadow p-6">
+        <h2 class="text-xl font-bold">おすすめの時間帯</h2>
+        <ul class="mt-3 list-disc list-inside space-y-2 text-sm leading-6">
+          <li><strong>夕景〜夜景</strong>：日没1時間前に到着→マジックアワー→夜景まで滞在</li>
+          <li>冬の快晴：視界が抜群で富士山のシルエットが狙い目</li>
+          <li>桜の時期は周辺道路が混雑、公共交通または早朝を推奨</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Access -->
+    <section class="mt-12">
+      <h2 class="text-2xl font-bold">アクセス</h2>
+      <div class="mt-4 grid gap-6 sm:grid-cols-3">
+        <div class="rounded-2xl bg-white shadow p-6">
+          <h3 class="font-semibold">電車＋バス</h3>
+          <p class="mt-2 text-sm leading-7">JR東海道線 <strong>平塚駅北口</strong> 3番のりばから <strong>平35系統（湘南平行き）</strong> で「<strong>湘南平</strong>」バス停下車、徒歩すぐ。</p>
+          <p class="mt-2 text-xs text-neutral-500">※ダイヤは季節・曜日で変動。最新の時刻表をご確認ください。</p>
+        </div>
+        <div class="rounded-2xl bg-white shadow p-6">
+          <h3 class="font-semibold">電車＋ハイキング</h3>
+          <p class="mt-2 text-sm leading-7">JR <strong>大磯駅</strong> から標識に従い登山口へ。ゆるやかな尾根道で <strong>約60分</strong> の初級ハイキング。</p>
+          <p class="mt-2 text-xs text-neutral-500">※暑熱期は熱中症に注意。滑りにくい靴で。</p>
+        </div>
+        <div class="rounded-2xl bg-white shadow p-6">
+          <h3 class="font-semibold">車</h3>
+          <p class="mt-2 text-sm leading-7">西湘バイパス「大磯西」から約15分。園内駐車場あり（台数に限りあり）。</p>
+          <p class="mt-2 text-xs text-neutral-500">※繁忙期は満車・渋滞あり。公共交通の利用が安心です。</p>
+        </div>
+      </div>
+      <div class="mt-6">
+        <a href="https://maps.app.goo.gl/FQ2VYp2h4j7zjdtU6" class="inline-flex items-center gap-2 rounded-xl bg-neutral-900 px-4 py-2 text-white text-sm hover:bg-neutral-800" target="_blank" rel="noopener">Googleマップで開く</a>
+      </div>
+    </section>
+
+    <!-- Model Course -->
+    <section class="mt-12">
+      <h2 class="text-2xl font-bold">90分モデルコース（夕景狙い）</h2>
+      <ol class="mt-4 list-decimal list-inside space-y-2 bg-white p-6 rounded-2xl shadow text-sm leading-7">
+        <li>到着（レストハウス周辺を散策）</li>
+        <li>買い物＆軽食（売店/レストラン）</li>
+        <li>展望デッキで日没待機（風が冷えるので上着推奨）</li>
+        <li>マジックアワー撮影（スマホでも夜景モード）</li>
+        <li>星と夜景を眺めて撤収</li>
+      </ol>
+    </section>
+
+    <!-- Tips -->
+    <section class="mt-12 grid gap-6 sm:grid-cols-2">
+      <div class="rounded-2xl bg-white shadow p-6">
+        <h2 class="text-2xl font-bold">撮影のコツ</h2>
+        <ul class="mt-3 list-disc list-inside space-y-2 text-sm leading-7">
+          <li>冬は空気が澄み、富士と街明かりのコントラストが強い</li>
+          <li>三脚NGの場所あり。手すり固定＆夜景モードで対応</li>
+          <li>人混みを避けたいなら <strong>平日または日没1時間前</strong> に到着</li>
+        </ul>
+      </div>
+      <div class="rounded-2xl bg-white shadow p-6">
+        <h2 class="text-2xl font-bold">周辺メモ</h2>
+        <ul class="mt-3 list-disc list-inside space-y-2 text-sm leading-7">
+          <li>園内はベンチ多数・トイレあり</li>
+          <li>売店のソフトクリームが人気（季節により変動）</li>
+          <li>桜の時期はライトアップあり（年により実施可否は変動）</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Footer / Source note -->
+    <footer class="mt-16 mb-6 text-xs text-neutral-500">
+      <p>情報は公的・観光サイト等をもとにまとめています。最新の営業情報・時刻表は出発前に公式でご確認ください。</p>
+      <p class="mt-2">© 2025 Shonandaira Guide (demo). Tailwind CSS CDN使用。画像未使用の軽量版。</p>
+    </footer>
+  </main>
+</body>
+</html>
